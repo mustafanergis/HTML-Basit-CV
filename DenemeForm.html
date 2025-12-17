@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Mustafa NERGİS">
+        <meta name="viewprot" content="width=device-width, inital-scale=1.0">
+        <meta http-equiv="refresh" content="300">
+        <title>Mustafa NERGİS</title>
+        <link rel="icon" href="/favicon.ico" type="image/x-icon">
+        <body>
+            <center><h1>Mustafa NERGİS Örnek CV Form</h1></center>
+            <form name="Denemeform" action="#" method="get" accept-charset="UTF-8" autocomplete="off" target="_blank">
+                <input type="date" style="float: right;"><br><br>
+                <fieldset>
+                    <legend>Kişisel Bilgiler</legend>
+                    <table>
+                        <tr><td>Ad-Soyad:</td><td><input name="personel_adsoyad" type="text" placeholder="_______________________" required>*</td></tr>
+                        <tr><td>Tel No:</td><td><input name="personel_telno" type="tel" placeholder="0(5xx) xxx xx xx" maxlength="11" required>*</td></tr>
+                        <tr><td>E-Posta:</td><td><input name="personel_eposta" type="mail" placeholder="birisi@example.com" maxlength="50" required>*</td></tr>
+                        <tr><td>Adres:</td><td><input name="personel_adres" type="text" maxlength="100" placeholder="_______________________" required>*</td></tr>
+                    </table>
+                </fieldset>
+                <fieldset>
+                    <legend>Hakkımda</legend>
+                    <textarea name="personel_özet" rows="10" cols="33" placeholder="Lütfen kendinizden bahsediniz." maxlength="1000" required></textarea>*
+                </fieldset>
+                <fieldset>
+                    <legend>Eğitim</legend>
+                    <table>
+                        <tr><td>Okul:</td><td><input name="personel_okula" type="text" maxlength="40" placeholder="_______________________" required>*</td></tr>
+                        <tr><td>Bölüm:</td><td><input name="personel_okulbölüm" type="text" maxlength="40" placeholder="_______________________" required>*</td></tr>
+                    </table>
+                Derece: <select name="Eğitim" form="öğretim">
+                    <optgroup  label="Derece">
+                        <option value="1">İlk Okul</option>
+                        <option value="1">Orta Okul</option>
+                        <option value="1">Lise</option>
+                        <option value="1">Ön Lisans</option>
+                        <option value="1">Lisans</option>
+                        <option value="1">Yüksek Lisans</option>
+                        <option value="1">Doktora</option>
+                    </optgroup>
+                </select>
+                </fieldset>
+                <fieldset>
+                    <legend>Deneyim</legend>
+                    <table>
+                        <tr><td>İşyeri Adı: </td><td><input name="personel_deneyim" type="text" maxlength="40" placeholder="_______________________" required>*</td></tr>
+                        <tr><td>Meslek: </td><td><input name="personel_deneyim2" type="text" maxlength="40" placeholder="_______________________" required>*</td></tr>
+                        <tr><td>Ayrılma Nedeni: </td><td><input name="personel_deneyim3" type="text" maxlength="100" placeholder="_______________________" required>*</td></tr>
+                        <tr><td>Başlama / Bitiş Tarihi: </td><td><input name="personel_deneyim3" type="date">&nbsp;<input type="date">*</td></tr>
+                    </table>
+                </fieldset>
+                <fieldset>
+                    <legend>Dosyadan Özgeçmiş Yükleme</legend>
+                    <table>
+                        <tr><td>Dosya Adı: </td><td><input type="text" maxlength="40" placeholder="_______________________"></td></tr>
+                        <tr><td>Dosya: </td><td><input type="file" name="dosyayükle"></td></tr>
+                    </table>
+                </fieldset>
+                
+                <input type="submit" style="float: right;">
+                <input type="reset" style="float: right;">
+            </form>
+        </body>
+    </head>
+</html>
